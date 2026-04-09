@@ -1,0 +1,88 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Layout Principal com Grid */
+.container {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh; /* Faz o site ocupar a tela toda */
+}
+
+header, footer {
+    grid-column: 1 / -1; /* Ocupa todas as colunas */
+    background-color: #d32f2f; /* Vermelho Pizza */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Barra Lateral (Aside) */
+aside {
+    background-color: #2e7d32; /* Verde Italiano */
+    padding: 20px;
+}
+
+aside nav {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+aside a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+aside a:hover {
+    background-color: #1b5e20;
+}
+
+/* Conteúdo Principal */
+main {
+    padding: 40px;
+    background-color: #fff9f0; /* Bege clarinho */
+}
+
+.inicio {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.inicio h2 {
+    color: #d32f2f;
+    font-size: 2.5rem;
+}
+
+/* Grid dentro do Main para os pratos */
+.menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Divide em duas partes iguais */
+    gap: 20px;
+}
+
+.sabor {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-bottom: 5px solid #d32f2f;
+    text-align: center;
+}
+
+.sabor h3 { 
+    color: #2e7d32; 
+}
+.sabor span { 
+    font-weight: bold; color: #d32f2f; display: block; margin-top: 10px; 
+}
